@@ -1,0 +1,7 @@
+After changes in css run
+npx gulp
+npx gulp watch
+
+Use shortcode for list all products
+[latest_products]
+[latest_products count='5'] default 4
